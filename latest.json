@@ -1,9 +1,9 @@
 {
-  "version": "1.32.0",
-  "notas": "REYMAR ahora está en español e inglés: botón EN / ES arriba (o Ajustes › Idioma). También entiende indicaciones y correcciones escritas en inglés. Después de actualizar, pulsa «Actualizar plugin» para que el panel de Photoshop también cambie de idioma.",
-  "notes_en": "REYMAR now speaks English and Spanish: EN / ES button at the top (or Settings › Language). It also understands instructions and corrections typed in English. After updating, click «Update plugin» so the Photoshop panel changes language too.",
+  "version": "1.32.1",
+  "notas": "Inglés arreglado: ya no salen frases mezcladas de inglés y español. REYMAR se queda en español salvo que pulses EN. Pulsa «Actualizar plugin» para el panel de Photoshop.",
+  "notes_en": "English fixed: no more sentences that mix English and Spanish. Click «Update plugin» for the Photoshop panel.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "c8ffaeafba9b341052f222e86902827f46bd014321c17b2706d50e763dd69bf5",
-  "tamano": 10163200,
+  "sha256": "c1759c80ed3d9faaa67bffd3301e523c1474471a0263cebb2f312391e1eed08c",
+  "tamano": 10171392,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }

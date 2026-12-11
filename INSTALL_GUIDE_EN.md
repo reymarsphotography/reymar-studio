@@ -12,7 +12,7 @@ Requirements: Windows 10/11, Photoshop 2024 or newer with its licence, about 12 
 4. When everything shows ✅, open Photoshop and you can start editing.
 
 ## Language
-REYMAR speaks English and Spanish. It starts in the language of your Windows; switch at any time with the **EN / ES** button at the top, or in ⚙︎ Settings › Idioma / Language. The Photoshop panel follows the same choice (after **Update plugin**). You can type instructions and corrections in English too, for example «a bit warmer, less contrast».
+REYMAR speaks English and Spanish. It starts in the language of your Windows (Spanish when you update from an older version); switch at any time with the **EN / ES** button at the top, or in ⚙︎ Settings › Idioma / Language. The Photoshop panel follows the same choice (after **Update plugin**). You can type instructions and corrections in English too, for example «a bit warmer, less contrast».
 
 ## If Photoshop shows «Disconnected»
 1. First time on this PC: in REYMAR, **My setup** tab, click **Install plugin** and then **Restart Photoshop**.
