@@ -1,8 +1,8 @@
 {
-  "version": "1.31.8",
-  "notas": "Las fotos de referencia aceptan cualquier formato: JPG, RAW, PNG, WebP, TIFF, BMP, GIF, PSD/PSB, y HEIC/AVIF si Windows sabe abrirlos. También puedes usar como referencia una foto final de REYMAR.",
+  "version": "1.31.9",
+  "notas": "«Actualizar plugin» ahora reinicia Photoshop solo para cargar el plugin nuevo. Referencias en cualquier formato (WebP, PNG, TIFF, PSD, HEIC…).",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "78b9590b50cba786f4b8e924af60ce718d36e2a4e795cf7aa9a2abf3ff1ee724",
-  "tamano": 9616896,
+  "sha256": "15085acda57e392f70be52098c42d76ff2be58a07c0700d30bcbc57108311516",
+  "tamano": 9617920,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
