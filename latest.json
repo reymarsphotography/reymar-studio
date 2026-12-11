@@ -1,8 +1,8 @@
 {
-  "version": "1.31.4",
-  "notas": "Los accesos directos usan el icono nuevo. Ventana propia (sin Chrome), actualizaciones con un clic, botón «Copiar informe de error», pestaña Tamaños, «Editar como esta», retratos solo con retoque de piel.",
+  "version": "1.31.5",
+  "notas": "Fotos muy grandes: si el PSD pasa de 2 GB se guarda como PSB (mismas capas). Las actualizaciones aparecen al momento. Pulsa «Actualizar plugin» en Ajustes después de actualizar.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "4d522b614675ded215e0aec57749dc7c8d621970e32844a9176e49b2331c701e",
-  "tamano": 9270784,
+  "sha256": "42620c1ec386bfe01c0e7c0c9e1e0983771cccebb3adc9bfc5f2bd8e926ba66d",
+  "tamano": 9251840,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
