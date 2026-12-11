@@ -12,6 +12,8 @@ Asistente de edición para fotógrafos: abre tus fotos en Photoshop, aplica el r
 2. Elige dónde instalarlo (o deja la carpeta recomendada).
 3. REYMAR se abre y te guía: plugin de Photoshop, Ollama y el modelo de IA.
 
+REYMAR está en **español e inglés**: cambia de idioma con el botón **EN / ES** de arriba.
+
 Las actualizaciones llegan solas: REYMAR avisa cuando hay una versión nueva y se actualiza con un clic.
 
 ## Qué necesitas
@@ -23,5 +25,11 @@ Las actualizaciones llegan solas: REYMAR avisa cuando hay una versión nueva y s
 ## ¿Algo falló?
 
 En REYMAR, pestaña **Mi equipo › Copiar informe de error**, y ábrelo como [aviso aquí](https://github.com/reymarsphotography/reymar-studio/issues/new).
+
+## English
+
+REYMAR Studio is an editing assistant for photographers: it opens your photos in Photoshop, retouches them with a local AI (free, on your own PC) and delivers the final photo, never touching the original. The program is in **English and Spanish**: use the **EN / ES** button at the top.
+
+**[⬇ Download the installer (REYMAR_Instalar.zip)](https://github.com/reymarsphotography/reymar-studio/raw/main/descargas/REYMAR_Instalar.zip)** · unzip it, open `REYMAR_Instalar.exe` and follow [INSTALL_GUIDE_EN.md](INSTALL_GUIDE_EN.md). Updates arrive by themselves with one click.
 
 Este repositorio solo contiene los instaladores. Ninguna foto ni dato personal sale de tu PC.

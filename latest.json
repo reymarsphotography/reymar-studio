@@ -1,8 +1,9 @@
 {
-  "version": "1.31.11",
-  "notas": "Ventana propia de REYMAR (ya no es una ventana de Edge): con su nombre e icono en la barra de tareas. Cierra la ventana vieja y abre REYMAR desde el icono.",
+  "version": "1.32.0",
+  "notas": "REYMAR ahora está en español e inglés: botón EN / ES arriba (o Ajustes › Idioma). También entiende indicaciones y correcciones escritas en inglés. Después de actualizar, pulsa «Actualizar plugin» para que el panel de Photoshop también cambie de idioma.",
+  "notes_en": "REYMAR now speaks English and Spanish: EN / ES button at the top (or Settings › Language). It also understands instructions and corrections typed in English. After updating, click «Update plugin» so the Photoshop panel changes language too.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "ec977769f5140cfc1b3e9aad71cda38d8eb19e3ea51e9aa31b633adc01bb738b",
-  "tamano": 10045440,
+  "sha256": "c8ffaeafba9b341052f222e86902827f46bd014321c17b2706d50e763dd69bf5",
+  "tamano": 10163200,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
