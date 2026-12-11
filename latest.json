@@ -1,9 +1,9 @@
 {
-  "version": "1.32.0",
-  "notas": "REYMAR ahora está en español e inglés: botón EN / ES arriba (o Ajustes › Idioma). También entiende indicaciones y correcciones escritas en inglés. Después de actualizar, pulsa «Actualizar plugin» para que el panel de Photoshop también cambie de idioma.",
-  "notes_en": "REYMAR now speaks English and Spanish: EN / ES button at the top (or Settings › Language). It also understands instructions and corrections typed in English. After updating, click «Update plugin» so the Photoshop panel changes language too.",
+  "version": "1.33.0",
+  "notas": "Nueva pestaña «Cambiar fondo»: Photoshop recorta a la persona a resolución completa, pone tu fondo (cualquier formato) e iguala luz y color, con PSD de capas editables. «Ideas de fondo» analiza la paleta y la luz de tu foto y te da prompts para Gemini. Después de actualizar, pulsa «Actualizar plugin» en Mi equipo.",
+  "notes_en": "New «Change background» tab: Photoshop cuts out the person at full resolution, places your background (any format) and matches light and colour, with a PSD of editable layers. «Background ideas» reads your photo's palette and light and gives you prompts for Gemini. After updating, click «Update plugin» in My setup.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "c8ffaeafba9b341052f222e86902827f46bd014321c17b2706d50e763dd69bf5",
-  "tamano": 10163200,
+  "sha256": "396e4bf94ff4772836f380bbb1b39487b04a13573f5b1259e85e51329e79d498",
+  "tamano": 10229248,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
