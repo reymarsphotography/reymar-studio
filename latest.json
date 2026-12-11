@@ -1,8 +1,8 @@
 {
-  "version": "1.31.6",
-  "notas": "Al terminar cada foto, REYMAR pregunta si guardar el PSD con capas o borrarlo (el JPG final se queda siempre). Si el PSD pasa de 2 GB se guarda como PSB. Después de actualizar, pulsa «Actualizar plugin» en Ajustes y reinicia Photoshop.",
+  "version": "1.31.7",
+  "notas": "Si Photoshop se cierra a mitad de una foto, REYMAR ya no se queda esperando: termina la foto y el botón Editar vuelve a funcionar. Pregunta si guardar el PSD con capas. PSB si pasa de 2 GB (pulsa «Actualizar plugin» en Ajustes).",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "f01bcd5c9960c520d298320363718fa4219958e3e9ce949ae0ad89bf5475cfe0",
-  "tamano": 9260032,
+  "sha256": "6a95f354bc0b56f10463f94ae0a9ad9b948e9b1fa23e3127890d85c80321097d",
+  "tamano": 9261568,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
