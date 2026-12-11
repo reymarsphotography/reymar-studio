@@ -1,8 +1,8 @@
 {
-  "version": "1.31.9",
-  "notas": "«Actualizar plugin» ahora reinicia Photoshop solo para cargar el plugin nuevo. Referencias en cualquier formato (WebP, PNG, TIFF, PSD, HEIC…).",
+  "version": "1.31.10",
+  "notas": "Arreglado el aviso «hay un plugin nuevo» que no se iba: «Actualizar plugin» instala y reinicia Photoshop solo. Referencias en cualquier formato (WebP, PNG, TIFF, PSD, HEIC…).",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "15085acda57e392f70be52098c42d76ff2be58a07c0700d30bcbc57108311516",
-  "tamano": 9617920,
+  "sha256": "155a69b0661414f038b628c256656359a8e968205dd9527164a94af9ea9208aa",
+  "tamano": 9618432,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
