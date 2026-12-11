@@ -1,0 +1,8 @@
+{
+  "version": "1.31.2",
+  "notas": "Ventana propia (sin Chrome), actualizaciones con un clic, botón «Copiar informe de error», pestaña Tamaños, «Editar como esta», retratos solo con retoque de piel, icono nuevo.",
+  "programa": "descargas/REYMAR_Studio.exe",
+  "sha256": "8768c3b9f93f88d0191bef6e50fd082ff68074a9a7f6f72852152d9c5481aa1b",
+  "tamano": 9268736,
+  "instalador": "descargas/REYMAR_Instalar.zip"
+}
