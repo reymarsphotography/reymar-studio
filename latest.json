@@ -1,8 +1,8 @@
 {
-  "version": "1.31.5",
-  "notas": "Fotos muy grandes: si el PSD pasa de 2 GB se guarda como PSB (mismas capas). Las actualizaciones aparecen al momento. Pulsa «Actualizar plugin» en Ajustes después de actualizar.",
+  "version": "1.31.6",
+  "notas": "Al terminar cada foto, REYMAR pregunta si guardar el PSD con capas o borrarlo (el JPG final se queda siempre). Si el PSD pasa de 2 GB se guarda como PSB. Después de actualizar, pulsa «Actualizar plugin» en Ajustes y reinicia Photoshop.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "42620c1ec386bfe01c0e7c0c9e1e0983771cccebb3adc9bfc5f2bd8e926ba66d",
-  "tamano": 9251840,
+  "sha256": "f01bcd5c9960c520d298320363718fa4219958e3e9ce949ae0ad89bf5475cfe0",
+  "tamano": 9260032,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
