@@ -1,8 +1,8 @@
 {
-  "version": "1.31.7",
-  "notas": "Si Photoshop se cierra a mitad de una foto, REYMAR ya no se queda esperando: termina la foto y el botón Editar vuelve a funcionar. Pregunta si guardar el PSD con capas. PSB si pasa de 2 GB (pulsa «Actualizar plugin» en Ajustes).",
+  "version": "1.31.8",
+  "notas": "Las fotos de referencia aceptan cualquier formato: JPG, RAW, PNG, WebP, TIFF, BMP, GIF, PSD/PSB, y HEIC/AVIF si Windows sabe abrirlos. También puedes usar como referencia una foto final de REYMAR.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "6a95f354bc0b56f10463f94ae0a9ad9b948e9b1fa23e3127890d85c80321097d",
-  "tamano": 9261568,
+  "sha256": "78b9590b50cba786f4b8e924af60ce718d36e2a4e795cf7aa9a2abf3ff1ee724",
+  "tamano": 9616896,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
