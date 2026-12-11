@@ -1,8 +1,8 @@
 {
-  "version": "1.31.10",
-  "notas": "Arreglado el aviso «hay un plugin nuevo» que no se iba: «Actualizar plugin» instala y reinicia Photoshop solo. Referencias en cualquier formato (WebP, PNG, TIFF, PSD, HEIC…).",
+  "version": "1.31.11",
+  "notas": "Ventana propia de REYMAR (ya no es una ventana de Edge): con su nombre e icono en la barra de tareas. Cierra la ventana vieja y abre REYMAR desde el icono.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "155a69b0661414f038b628c256656359a8e968205dd9527164a94af9ea9208aa",
-  "tamano": 9618432,
+  "sha256": "ec977769f5140cfc1b3e9aad71cda38d8eb19e3ea51e9aa31b633adc01bb738b",
+  "tamano": 10045440,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
