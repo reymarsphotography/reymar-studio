@@ -1,8 +1,8 @@
 {
-  "version": "1.31.3",
-  "notas": "Primera actualización automática desde GitHub. Ventana propia (sin Chrome), actualizaciones con un clic, botón «Copiar informe de error», pestaña Tamaños, «Editar como esta», retratos solo con retoque de piel, icono nuevo.",
+  "version": "1.31.4",
+  "notas": "Los accesos directos usan el icono nuevo. Ventana propia (sin Chrome), actualizaciones con un clic, botón «Copiar informe de error», pestaña Tamaños, «Editar como esta», retratos solo con retoque de piel.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "33a9add2cd4cd7b6c140c1e52ac231c8ffdbfb7a9e3275afeeea04cd175efe2d",
-  "tamano": 9268736,
+  "sha256": "4d522b614675ded215e0aec57749dc7c8d621970e32844a9176e49b2331c701e",
+  "tamano": 9270784,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
