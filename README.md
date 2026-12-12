@@ -19,12 +19,13 @@ Las actualizaciones llegan solas: REYMAR avisa cuando hay una versión nueva y s
 ## Qué necesitas
 
 - Windows 10 u 11
-- Adobe Photoshop 2025 o posterior
-- Unos 6 GB libres para la IA local (Ollama + modelo Qwen)
+- Adobe Photoshop 2024 o posterior
+- Unos 12 GB libres: unos 8 GB para la IA local (Ollama, Qwen para editar y Gemma para el control de calidad) y el resto para trabajar con las fotos
+- Recomendado: tarjeta gráfica NVIDIA
 
 ## ¿Algo falló?
 
-En REYMAR, pestaña **Mi equipo › Copiar informe de error**, y ábrelo como [aviso aquí](https://github.com/reymarsphotography/reymar-studio/issues/new).
+En REYMAR, pestaña **Mi equipo › Copiar informe de error**, revísalo (REYMAR ya oculta tu nombre de usuario de Windows) y ábrelo como [aviso aquí](https://github.com/reymarsphotography/reymar-studio/issues/new).
 
 ## English
 

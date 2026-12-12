@@ -1,13 +1,14 @@
 # REYMAR Studio · Cómo instalarlo en otra PC
 
-Requisitos: Windows 10/11, Photoshop 2024 o más nuevo con su licencia, unos 12 GB libres. Se recomienda una tarjeta gráfica NVIDIA.
+Requisitos: Windows 10/11, Photoshop 2024 o más nuevo con su licencia, unos 12 GB libres (unos 8 GB son para la IA local: Ollama, Qwen y Gemma). Se recomienda una tarjeta gráfica NVIDIA.
 
-1. Copia `REYMAR_Instalar_v1.23.4.exe` a la PC y ábrelo. Responde **Sí**. No necesita administrador.
+1. Descomprime `REYMAR_Instalar.zip` y abre `REYMAR_Instalar.exe`. Responde **Sí**. No necesita administrador.
 2. REYMAR se instala en `%LOCALAPPDATA%\Programs\REYMAR Studio`, crea accesos en el Escritorio y en el menú Inicio, y se abre.
 3. Si falta algo, aparece **Puesta a punto** con una lista:
    - **Instalar plugin**: lo instala en Photoshop con el instalador oficial de Adobe.
    - **Instalar Ollama**: lo descarga de ollama.com y lo instala sin preguntas.
    - **Descargar modelo**: baja Qwen (unos 3 GB) con barra de progreso.
+   - **Descargar IA de control**: baja Gemma 3 (unos 3 GB), que revisa cada foto editada.
    - Photoshop y los plugins de pago (Retouch4me) se instalan con la licencia de cada uno. REYMAR da el enlace y usa los que encuentre.
 4. Cuando todo está en ✅, abre Photoshop y ya puedes editar. El botón ✓ de arriba vuelve a abrir la puesta a punto.
 
@@ -24,7 +25,7 @@ Si sigue fallando, envía el archivo `reymar_puesta_a_punto.log`. Está en `%LOC
 No hace falta UXP Developer Tools. REYMAR abre Photoshop solo cuando pulsas Editar, o con el botón **Abrir Photoshop** de la barra amarilla.
 1. Primera vez en esta PC: en REYMAR, pestaña **Equipo**, pulsa **Instalar plugin** y luego **Reiniciar Photoshop**.
 2. Si Photoshop está abierto pero no conecta: en Photoshop, menú **Plugins → REYMAR Studio**. Se abre un panel pequeño: déjalo abierto o acoplado y Photoshop lo recordará.
-3. Plan B: doble clic en `REYMAR_Studio_plugin_1.12.0.ccx`, que está junto a REYMAR.
+3. Plan B: doble clic en `REYMAR_Studio_plugin_<versión>.ccx` (por ejemplo `REYMAR_Studio_plugin_1.15.1.ccx`), que está junto a REYMAR.
 
 ## Elegir la foto
 - Pulsa **Elegir carpeta de fotos…**, elige la carpeta y REYMAR muestra cuántas fotos hay, con miniaturas. Pulsa la foto que quieras y luego **Procesar foto**.
