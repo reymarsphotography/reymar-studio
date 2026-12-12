@@ -1,9 +1,9 @@
 {
-  "version": "1.33.3",
-  "notas": "«Editar carpeta completa» en 3 pasos claros (carpeta → estilo o referencia → Editar todas las fotos), y por defecto edita todas. Junto a tus fotos ya solo queda la foto final (y el PSD si lo eliges): el informe y las vistas previas van a la carpeta interna de REYMAR.",
-  "notes_en": "«Edit whole folder» in 3 clear steps (folder → style or reference → Edit all photos), editing every photo by default. Next to your photos only the final photo stays (and the PSD if you choose): the report and previews go to REYMAR's own folder.",
+  "version": "1.33.4",
+  "notas": "Protección de piel: si un estilo cálido o una referencia ponen la piel naranja, REYMAR lo mide y añade la capa «Proteger piel». Carpeta completa en 3 pasos y solo la foto final junto a tus fotos.",
+  "notes_en": "Skin protection: if a warm style or a reference turns skin orange, REYMAR measures it and adds a «Protect skin» layer. Whole folder in 3 steps and only the final photo next to your photos.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "c58fee8d0669d2ed16e4ed39b7bccf64282ff97858c52939f4fe1ed80ed287f4",
-  "tamano": 10259968,
+  "sha256": "34d494ef1d60a26b3ebeea55927bb5a9553f0f6770e835ebbcd284bf891a0621",
+  "tamano": 10267136,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
