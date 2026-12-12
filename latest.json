@@ -1,9 +1,9 @@
 {
-  "version": "1.33.1",
-  "notas": "Mi equipo: ya no sale el aviso viejo de Ollama cuando la IA local funciona, y el plugin no sale como error cuando Photoshop simplemente está cerrado. Incluye «Cambiar fondo».",
-  "notes_en": "My setup: the old Ollama warning no longer shows when the local AI works, and the plugin is not shown as an error when Photoshop is simply closed. Includes «Change background».",
+  "version": "1.33.2",
+  "notas": "Fotos de referencia copiadas con mucha más fidelidad (también en retratos), eligiendo el preset de Camera Raw que más se acerca a la referencia sin gastar IA. Estilos profesionales con un clic (Fine Art, High Key, Low Key, cine, película, B/N…). Nueva opción del PSD: preguntar, guardar siempre o no guardar. Pulsa «Actualizar plugin» en Mi equipo.",
+  "notes_en": "Reference photos copied much more faithfully (portraits too), choosing the Camera Raw preset closest to the reference without spending AI. One-click professional styles (Fine Art, High Key, Low Key, cinematic, film, B&W…). New PSD option: ask, always keep or don't keep. Click «Update plugin» in My setup.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "75b111756b4d3b1df5c5b6687b7845bc93214b58c0f38e90b17544c7ea80fc31",
-  "tamano": 10232832,
+  "sha256": "2456e2ef66ee841a8f19b3749cd1b281524a7854bb444b7621d19fe4e2d59396",
+  "tamano": 10253312,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
