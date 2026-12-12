@@ -1,9 +1,9 @@
 {
-  "version": "1.34.1",
-  "notas": "Copia de referencia en retratos: copia la luz y el color de la piel, con blancos limpios. La IA de control de calidad compara antes y después y quita la igualación si empeora la foto.",
-  "notes_en": "Portrait reference copying: matches the skin light and colour, keeping whites clean. The quality-control AI compares before and after and removes the match if it makes the photo worse.",
+  "version": "1.34.2",
+  "notas": "Con «dejar abierto», el PSD con capas se queda abierto y guardado tal como lo dejó la IA, para retocar a mano. Incluye la copia de referencia desde la piel y el control de calidad que actúa.",
+  "notes_en": "With \"keep open\", the layered PSD stays open and saved exactly as the AI left it, for manual retouching. Includes skin-based reference copying and the acting quality control.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "dbf78dc68e4ee3423d41a058ebe03783edcdd6234c61020bc127a9c44309342f",
-  "tamano": 10514944,
+  "sha256": "b8136a5df4c4075b89732f113de7356423d3a779ffab39b196cc504dee1645d5",
+  "tamano": 10515456,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
