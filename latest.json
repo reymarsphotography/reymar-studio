@@ -1,9 +1,9 @@
 {
-  "version": "1.33.4",
-  "notas": "Protección de piel: si un estilo cálido o una referencia ponen la piel naranja, REYMAR lo mide y añade la capa «Proteger piel». Carpeta completa en 3 pasos y solo la foto final junto a tus fotos.",
-  "notes_en": "Skin protection: if a warm style or a reference turns skin orange, REYMAR measures it and adds a «Protect skin» layer. Whole folder in 3 steps and only the final photo next to your photos.",
+  "version": "1.33.6",
+  "notas": "Nueva pestaña «Convertir formatos». Sin fotos naranjas: tu estilo guardado se aplica suave y la piel queda protegida. «Editar carpeta completa» en 3 pasos y solo la foto final junto a tus fotos.",
+  "notes_en": "New «Convert formats» tab. No more orange photos: your saved style is applied gently and skin is protected. «Edit whole folder» in 3 steps and only the final photo next to your photos.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "34d494ef1d60a26b3ebeea55927bb5a9553f0f6770e835ebbcd284bf891a0621",
-  "tamano": 10267136,
+  "sha256": "076701e76a0c41cbec4061277419867b2b7a342f01d5e9e37e06e43c785b90be",
+  "tamano": 10476544,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
