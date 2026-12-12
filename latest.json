@@ -1,9 +1,9 @@
 {
-  "version": "1.33.4",
-  "notas": "Protección de piel: si un estilo cálido o una referencia ponen la piel naranja, REYMAR lo mide y añade la capa «Proteger piel». Carpeta completa en 3 pasos y solo la foto final junto a tus fotos.",
-  "notes_en": "Skin protection: if a warm style or a reference turns skin orange, REYMAR measures it and adds a «Protect skin» layer. Whole folder in 3 steps and only the final photo next to your photos.",
+  "version": "1.33.5",
+  "notas": "Nueva pestaña «Convertir formatos»: convierte una imagen o una carpeta entera a JPG, PNG, TIFF, PSD, PDF, WebP o BMP sin perder resolución, con el DPI y el tamaño en cm que quieras. También hace los archivos para sublimación, grabado y corte láser: PNG con fondo transparente, SVG, DXF y EPS vectorizados y foto tramada para grabar en madera, vidrio o cuero. Incluye la protección de piel.",
+  "notes_en": "New «Convert formats» tab: converts one image or a whole folder to JPG, PNG, TIFF, PSD, PDF, WebP or BMP without losing resolution, at the DPI and size in cm you choose. It also makes files for sublimation, engraving and laser cutting: PNG with a transparent background, vectorized SVG, DXF and EPS, and dithered photos to engrave on wood, glass or leather. Includes skin protection.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "34d494ef1d60a26b3ebeea55927bb5a9553f0f6770e835ebbcd284bf891a0621",
-  "tamano": 10267136,
+  "sha256": "548c8824cec509b38e3baa87c6ac00c8c4c1c0fe2a768324a624c5f22accab47",
+  "tamano": 10475520,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
