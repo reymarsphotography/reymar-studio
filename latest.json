@@ -1,11 +1,11 @@
 {
-  "version": "1.35.6",
-  "notas": "Nuevo: «¿Qué más deseas hacer con esta imagen?». Después de editar una foto puedes seguir trabajando sobre el mismo documento abierto en Photoshop: cambiar fondo (reutiliza el recorte), luz, color, piel, quitar objetos o instrucciones propias. Cada cambio se guarda como una foto nueva sin sobrescribir, y puedes volver a cualquier versión.",
-  "notes_en": "New: \"What else would you like to do with this image?\". After editing a photo you can keep working on the same document open in Photoshop: change background (reuses the cut-out), lighting, colour, skin, remove objects or your own instructions. Each change is saved as a new photo without overwriting, and you can go back to any version.",
+  "version": "1.35.7",
+  "notas": "«Editar toda la carpeta» ahora edita cada foto con la IA igual que «Editar foto», usa tus indicaciones y tu referencia, y muestra una barra de progreso (foto X de N) con un botón Detener. Incluye «¿Qué más deseas hacer con esta imagen?».",
+  "notes_en": "\"Edit whole folder\" now edits every photo with the AI just like \"Edit photo\", uses your instructions and reference, and shows a progress bar (photo X of N) with a Stop button. Includes \"What else would you like to do with this image?\".",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "73d3060dc615552ccdb24ffebe1f37205b90e83811af1b28d0c53698c040875a",
-  "tamano": 10550272,
+  "sha256": "5c5c0a4c586c4ea1dd957ee914610b1ee59909a130fb170ee6ff61003591982c",
+  "tamano": 10552832,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "9862e9759105cefa31e9f5ff4edb4fd9b4728555f9cf290ed9c83fd151722ab8",
-  "tamano_instalador_zip": 5221175
+  "sha256_instalador_zip": "2c6ecc4dced7ea924eab318a973be00c014978732130ec7579c8ab5030b67cbb",
+  "tamano_instalador_zip": 5219737
 }
