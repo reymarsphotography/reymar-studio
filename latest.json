@@ -1,9 +1,9 @@
 {
-  "version": "1.34.0",
-  "notas": "Photoshop cerrado ya no aparece como conectado. Incluye la copia de referencia mejorada, la IA de control de calidad (Gemma 3) y la corrección de lente y ruido automática.",
-  "notes_en": "A closed Photoshop no longer shows as connected. Includes better reference copying, the quality-control AI (Gemma 3) and automatic lens and noise correction.",
+  "version": "1.34.1",
+  "notas": "Copia de referencia en retratos: copia la luz y el color de la piel, con blancos limpios. La IA de control de calidad compara antes y después y quita la igualación si empeora la foto.",
+  "notes_en": "Portrait reference copying: matches the skin light and colour, keeping whites clean. The quality-control AI compares before and after and removes the match if it makes the photo worse.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "141631886f6b8d74fec8bed15801080495ba6513c25f9e1f15f3d42e19eeea59",
-  "tamano": 10505728,
+  "sha256": "dbf78dc68e4ee3423d41a058ebe03783edcdd6234c61020bc127a9c44309342f",
+  "tamano": 10514944,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
