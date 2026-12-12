@@ -1,9 +1,9 @@
 {
-  "version": "1.33.6",
-  "notas": "Nueva pestaña «Convertir formatos». Sin fotos naranjas: tu estilo guardado se aplica suave y la piel queda protegida. «Editar carpeta completa» en 3 pasos y solo la foto final junto a tus fotos.",
-  "notes_en": "New «Convert formats» tab. No more orange photos: your saved style is applied gently and skin is protected. «Edit whole folder» in 3 steps and only the final photo next to your photos.",
+  "version": "1.33.9",
+  "notas": "Copia de referencia mejorada: mide en Photoshop y copia el color desde la piel. Segunda IA (Gemma 3) solo para control de calidad. Corrección de lente, aberración cromática y ruido automáticas en todas las fotos.",
+  "notes_en": "Better reference copying: measured in Photoshop and taken from the skin. A second AI (Gemma 3) only for quality control. Automatic lens, chromatic aberration and noise correction on every photo.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "076701e76a0c41cbec4061277419867b2b7a342f01d5e9e37e06e43c785b90be",
-  "tamano": 10476544,
+  "sha256": "2289f4dd8b8316cabe390c65c16beba6ae6083b306bf19c937a850ba7514b01d",
+  "tamano": 10506240,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
