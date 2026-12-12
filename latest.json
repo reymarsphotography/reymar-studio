@@ -1,9 +1,9 @@
 {
-  "version": "1.33.9",
-  "notas": "Copia de referencia mejorada: mide en Photoshop y copia el color desde la piel. Segunda IA (Gemma 3) solo para control de calidad. Corrección de lente, aberración cromática y ruido automáticas en todas las fotos.",
-  "notes_en": "Better reference copying: measured in Photoshop and taken from the skin. A second AI (Gemma 3) only for quality control. Automatic lens, chromatic aberration and noise correction on every photo.",
+  "version": "1.34.0",
+  "notas": "Photoshop cerrado ya no aparece como conectado. Incluye la copia de referencia mejorada, la IA de control de calidad (Gemma 3) y la corrección de lente y ruido automática.",
+  "notes_en": "A closed Photoshop no longer shows as connected. Includes better reference copying, the quality-control AI (Gemma 3) and automatic lens and noise correction.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "2289f4dd8b8316cabe390c65c16beba6ae6083b306bf19c937a850ba7514b01d",
-  "tamano": 10506240,
+  "sha256": "141631886f6b8d74fec8bed15801080495ba6513c25f9e1f15f3d42e19eeea59",
+  "tamano": 10505728,
   "instalador": "descargas/REYMAR_Instalar.zip"
 }
