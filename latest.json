@@ -1,11 +1,11 @@
 {
-  "version": "1.34.3",
-  "notas": "El informe de error oculta tu nombre de usuario de Windows. Guías actualizadas.",
-  "notes_en": "The error report hides your Windows user name. Updated guides.",
+  "version": "1.35.6",
+  "notas": "Nuevo: «¿Qué más deseas hacer con esta imagen?». Después de editar una foto puedes seguir trabajando sobre el mismo documento abierto en Photoshop: cambiar fondo (reutiliza el recorte), luz, color, piel, quitar objetos o instrucciones propias. Cada cambio se guarda como una foto nueva sin sobrescribir, y puedes volver a cualquier versión.",
+  "notes_en": "New: \"What else would you like to do with this image?\". After editing a photo you can keep working on the same document open in Photoshop: change background (reuses the cut-out), lighting, colour, skin, remove objects or your own instructions. Each change is saved as a new photo without overwriting, and you can go back to any version.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "f6b94476f7ff0cf741e45aabb1c309340fb03482aaf9261c172b9e121bb597a6",
-  "tamano": 10515456,
+  "sha256": "73d3060dc615552ccdb24ffebe1f37205b90e83811af1b28d0c53698c040875a",
+  "tamano": 10550272,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "53d591677bfadc5f00915c1f3ab6e85594a42ba59133cdfdbbea266d7075a025",
-  "tamano_instalador_zip": 5322645
+  "sha256_instalador_zip": "9862e9759105cefa31e9f5ff4edb4fd9b4728555f9cf290ed9c83fd151722ab8",
+  "tamano_instalador_zip": 5221175
 }
