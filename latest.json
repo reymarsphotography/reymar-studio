@@ -1,11 +1,11 @@
 {
-  "version": "1.36.0",
-  "notas": "Nuevo Centro de actividad: una barra abajo muestra siempre qué está haciendo REYMAR de verdad (foto, etapa, foto X de N, tiempo y botón Detener) y el botón «Actividad» abre el historial y el estado de Photoshop y de la IA. REYMAR ya no deja de vigilar un trabajo si pierde la conexión un momento, no empieza dos trabajos a la vez en Photoshop, no se actualiza en mitad de un trabajo y confirma de verdad que la versión nueva arrancó. Fondo gris neutro sin brillos de color para juzgar mejor las fotos.",
-  "notes_en": "New Activity center: a bar at the bottom always shows what REYMAR is really doing (photo, stage, photo X of N, time and a Stop button), and the «Activity» button opens the history and the Photoshop and AI status. REYMAR no longer stops following a job after a brief connection loss, never runs two jobs at once in Photoshop, never updates in the middle of a job, and really confirms that the new version started. Neutral grey background without coloured glows, to judge photos better.",
+  "version": "1.36.1",
+  "notas": "REYMAR Studio ya lleva su propio icono dentro del programa y del instalador: el acceso directo del escritorio y la barra de tareas muestran el icono de REYMAR. Incluye todo lo de la 1.36.0 (Centro de actividad, trabajos más robustos y actualización segura).",
+  "notes_en": "REYMAR Studio now carries its own icon inside the program and the installer: the desktop shortcut and the taskbar show the REYMAR icon. Includes everything from 1.36.0 (Activity center, sturdier jobs and safe updates).",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "d89c1498454a10e3476afb4c6020649e84cd7fde6dd5611c36558116b3a04c0c",
-  "tamano": 11009024,
+  "sha256": "52f0f885f365edf3702dd84efbefff5e7a8511f341f2decce326191ad6a2cded",
+  "tamano": 11072000,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "8c99e69666f8ccb0442c20acbd88da1cd5e86757b0f09ea9c544c102eda0aebc",
-  "tamano_instalador_zip": 5445444
+  "sha256_instalador_zip": "772ec04329c7188f7e6448e0ffccd5b936642dcf6313572e51fa2176fcb6729f",
+  "tamano_instalador_zip": 5569987
 }
