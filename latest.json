@@ -1,11 +1,11 @@
 {
-  "version": "1.36.1",
-  "notas": "REYMAR Studio ya lleva su propio icono dentro del programa y del instalador: el acceso directo del escritorio y la barra de tareas muestran el icono de REYMAR. Incluye todo lo de la 1.36.0 (Centro de actividad, trabajos más robustos y actualización segura).",
-  "notes_en": "REYMAR Studio now carries its own icon inside the program and the installer: the desktop shortcut and the taskbar show the REYMAR icon. Includes everything from 1.36.0 (Activity center, sturdier jobs and safe updates).",
+  "version": "1.36.2",
+  "notas": "Corrige las fotos naranjas y oscuras: algunos presets creativos de Camera Raw (por ejemplo looks «cálido, oscuro») bajaban la exposición hasta un paso entero y calentaban la piel. Ahora REYMAR limita siempre exposición, temperatura y saturación de naranjas y rojos para que la luz y la piel queden naturales, y el informe dice qué se limitó. Mantiene el icono y el Centro de actividad.",
+  "notes_en": "Fixes orange, dark photos: some creative Camera Raw presets (for example «warm, dark» looks) lowered exposure by up to a full stop and warmed the skin. REYMAR now always limits exposure, temperature and orange/red saturation so light and skin stay natural, and the report says what was limited. Keeps the icon and the Activity center.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "52f0f885f365edf3702dd84efbefff5e7a8511f341f2decce326191ad6a2cded",
-  "tamano": 11072000,
+  "sha256": "9cea73a670d645be83a7b89d192941e38ff72cb0a793013ba13330fb9ac07c65",
+  "tamano": 11075072,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "772ec04329c7188f7e6448e0ffccd5b936642dcf6313572e51fa2176fcb6729f",
-  "tamano_instalador_zip": 5569987
+  "sha256_instalador_zip": "46b8c51d19aafcfb31dc8c7f914f0ab47e5d30b13bbe4d6de84a520190054031",
+  "tamano_instalador_zip": 5569587
 }
