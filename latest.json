@@ -1,11 +1,11 @@
 {
-  "version": "1.36.3",
-  "notas": "Nuevo control de naturalidad antes de guardar cada foto: REYMAR mide en Photoshop la piel y la luz y, si la piel salió naranja o gris o la foto quedó oscura, quita él mismo la capa culpable (primero el look de Camera Raw, luego la igualación a la referencia) hasta que la foto vuelve a ser natural. Ya no se limita a avisar. Incluye los límites de naturalidad de la 1.36.2.",
-  "notes_en": "New natural check before each photo is saved: REYMAR measures skin and light in Photoshop and, if the skin turned orange or grey or the photo went dark, it removes the responsible layer itself (first the Camera Raw look, then the reference match) until the photo is natural again. It no longer just warns. Includes the natural limits of 1.36.2.",
+  "version": "1.36.4",
+  "notas": "Actualización de recuperación: restaura la galería de miniaturas al elegir carpeta o foto, conserva la edición por referencia y verifica el preset real a la intensidad elegida antes de aplicarlo. Comprueba la retirada de capas de referencia rechazadas, mejora la cancelación y el contador de lotes, e incorpora controles antirregresiones en código e instalador. Mantiene las protecciones de naturalidad de la versión anterior. Corrige la reconexión y las respuestas duplicadas del plugin, conserva el modo solo retoque en series, protege el original al cambiar fondo, verifica el guardado PSD/PSB, mejora la privacidad y las entregas de lotes grandes. Añade diagnóstico regional de referencias sin modificar los ajustes de edición. Protege el ejecutable anterior durante instalación y actualización, conserva una copia de recuperación y bloquea cierres y actualizaciones manuales durante operaciones activas. Candidata de prueba: elimina el estilo de fábrica, proporciona la referencia visual a Qwen, mide la dirección cromática y rechaza igualaciones que empeoran el objetivo. Control de calidad independiente por foto; la autocorrección final y la validación fotográfica real siguen pendientes.",
+  "notes_en": "Recovery update: restores the thumbnail gallery for folder or photo selection, preserves reference editing and checks the actual preset at the chosen intensity before applying it. Verifies removal of rejected reference layers, improves cancellation and batch counting, and adds regression checks for source and installer. Preserves the previous naturalness safeguards. Fixes plugin reconnection and duplicate replies, preserves retouch-only mode in series, protects originals during background changes, checks PSD/PSB saves, improves privacy reporting and large-batch deliveries. Adds regional reference diagnostics without changing editing adjustments. Protects the previous executable during installation and updates, retains a recovery copy and blocks shutdown and manual updates during active operations. Test candidate: removes the factory style, provides the visual reference to Qwen, measures color direction, and rejects matching adjustments that move away from the target. Independent quality review per photo; final corrective loop and real photographic validation remain pending.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "ebbc90ba89feecad586a5097e917d6eb2c8ecaa076d2e6821008860c79c2baec",
-  "tamano": 11086336,
+  "sha256": "7b7a7c44e2049ca4fb589c786d883fe33261d2c625ca91a4d4e8df773f1e07ba",
+  "tamano": 11138048,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "25d864b7e1e15aa162fffa0df573ce4a8152ba32160d398ad91f080a8cd1f0cb",
-  "tamano_instalador_zip": 5576557
+  "sha256_instalador_zip": "0b6c67f2a4189ea20700c33ce07b414fca5812f9d708055bbf9de3e47e35bd8f",
+  "tamano_instalador_zip": 5599273
 }
