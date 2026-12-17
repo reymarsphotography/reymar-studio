@@ -1,11 +1,11 @@
 {
-  "version": "1.36.28",
-  "notas": "REYMAR Studio 1.36.28. Esferas en los 24 estilos. Instrucciones internas para Ollama en inglés. Fine Art reconoce el nombre escrito, conserva negros profundos y se incluye en la evaluación visual. Elección de color por edición, revisión previa de modos selectivos, protección contra informes sin JPEG utilizable y omisión del revelado global en Solo el fondo. Pendiente validación en Photoshop real.",
-  "notes_en": "REYMAR Studio 1.36.28. Sphere previews, English local model instructions, Fine Art recognition and style-aware review, per-edit color scope, selective pre-save review, report validation and background-only grading safeguards. Real Photoshop validation pending.",
+  "version": "1.36.29",
+  "notas": "Actualización de prueba 1.36.29. Diseño nuevo: barra lateral, visor grande con Mi foto, Referencia y Antes/Después (deslizador, zoom, lado a lado y pantalla completa), panel Referencia con Aprobar, Corregir y Rechazar, y carrusel tipo Cover Flow de fotos (con selección múltiple) y de los 24 estilos. Nuevo: Editar seleccionadas, con el mismo estilo. Incluye la sesión coherente y la selección inteligente. Todas las funciones anteriores se conservan. Pendiente validación en Photoshop real.",
+  "notes_en": "1.36.29 test update. New design: sidebar, large viewer with My photo, Reference and Before/After (slider, zoom, side by side and full screen), Reference panel with Approve, Correct and Reject, and a Cover Flow carousel of photos (multiple selection) and the 24 styles. New: Edit selected, with one style. Includes coherent session and smart selection. All previous functions kept. Real Photoshop validation pending.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "91147a4fade6f1fc03f912f7529b9772f7a161bcc9882c8aeedc6fa96cd75f1d",
-  "tamano": 19660288,
+  "sha256": "19de4a3a8053caed073299e9637a0e571bda24d906e7a293cec6b3f6c44ccfd0",
+  "tamano": 23333376,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "e1e5fc32a53e2b8f0f98032e27f39cf8907afef0964bc3382c33af203e90c1d3",
-  "tamano_instalador_zip": 13286527
+  "sha256_instalador_zip": "0329b4f9314d077cf83d944c7a23cc2c3714f7efee06708ae227f3bcf2643577",
+  "tamano_instalador_zip": 16583722
 }
