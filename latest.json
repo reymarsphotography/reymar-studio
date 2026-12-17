@@ -1,17 +1,17 @@
 {
-  "version": "1.36.30",
-  "notas": "Actualización de prueba 1.36.30. Editar usa la foto del centro del carrusel aunque no la hayas pulsado. Diseño nuevo: barra lateral, visor grande con Mi foto, Referencia y Antes/Después (deslizador, zoom, lado a lado y pantalla completa), panel Referencia con Aprobar, Corregir y Rechazar, y carrusel tipo Cover Flow de fotos (con selección múltiple) y de los 24 estilos. Nuevo: Editar seleccionadas, con el mismo estilo. Incluye la sesión coherente y la selección inteligente. Todas las funciones anteriores se conservan. Pendiente validación en Photoshop real.",
-  "notes_en": "1.36.30 test update. Edit uses the photo in the centre of the carousel even if you did not click it. New design: sidebar, large viewer with My photo, Reference and Before/After (slider, zoom, side by side and full screen), Reference panel with Approve, Correct and Reject, and a Cover Flow carousel of photos (multiple selection) and the 24 styles. New: Edit selected, with one style. Includes coherent session and smart selection. All previous functions kept. Real Photoshop validation pending.",
+  "version": "1.36.31",
+  "notas": "Actualización de prueba 1.36.31. Si la IA local (Ollama) está cerrada, REYMAR la abre sola al pulsar Editar y espera a que responda, igual que con Photoshop. Si la edición se detiene antes del retoque, ya no culpa a un Retouch4me que falta. Editar usa la foto del centro del carrusel aunque no la hayas pulsado. Diseño nuevo: barra lateral, visor grande con Mi foto, Referencia y Antes/Después (deslizador, zoom, lado a lado y pantalla completa), panel Referencia con Aprobar, Corregir y Rechazar, y carrusel tipo Cover Flow de fotos (con selección múltiple) y de los 24 estilos. Nuevo: Editar seleccionadas, con el mismo estilo. Incluye la sesión coherente y la selección inteligente. Todas las funciones anteriores se conservan. Pendiente validación en Photoshop real.",
+  "notes_en": "1.36.31 test update. If the local AI (Ollama) is closed, REYMAR opens it when you press Edit and waits for it, as with Photoshop. If an edit stops before retouching, it no longer blames a missing Retouch4me. Edit uses the photo in the centre of the carousel even if you did not click it. New design: sidebar, large viewer with My photo, Reference and Before/After (slider, zoom, side by side and full screen), Reference panel with Approve, Correct and Reject, and a Cover Flow carousel of photos (multiple selection) and the 24 styles. New: Edit selected, with one style. Includes coherent session and smart selection. All previous functions kept. Real Photoshop validation pending.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "152b2431daa3154d8f47c9d65cc762c241aea1a7430a564570a753fd62fe215e",
-  "tamano": 23333888,
+  "sha256": "c1b89ba246667380cd422f2c41ce935ee008e7288e1d29b97c7e6d2059c8e8a2",
+  "tamano": 23390208,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "2ca51def8bb373f680334420bd820770646f716cce8b490875e4df3bb0436afb",
-  "tamano_instalador_zip": 16583966,
+  "sha256_instalador_zip": "bdcb6882cccec4cdbfe76de397167084f559003ff0553f39b9ab10b9f2f60022",
+  "tamano_instalador_zip": 16606611,
   "programa_mac": "descargas/REYMAR_Studio_mac",
-  "sha256_mac": "7cbd4069c959be84246c411624c1c648fd438e1b513c6832092f8c531eb53000",
+  "sha256_mac": "684ddab4049081ddf9d28a64f982e0d48a0a5258e77d2ca6ac7950930c6114fd",
   "tamano_mac": 44810240,
   "instalador_mac": "descargas/REYMAR_Studio_Mac.zip",
-  "sha256_instalador_mac": "5b9e1caa1dea4f40c7b0d2526a6569628530682e36ed0c5cbdd8540d73c7ded6",
-  "tamano_instalador_mac": 31401333
+  "sha256_instalador_mac": "afbb044276f145cf853ae12d33f9e7392d6b55f0d684ac48f8937b69394eb9f6",
+  "tamano_instalador_mac": 31405329
 }
