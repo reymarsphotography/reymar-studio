@@ -12,13 +12,23 @@ Asistente de edición para fotógrafos: abre tus fotos en Photoshop, aplica el r
 2. Elige dónde instalarlo (o deja la carpeta recomendada).
 3. REYMAR se abre y te guía: plugin de Photoshop, Ollama y el modelo de IA.
 
+### Mac (prueba)
+
+**[⬇ Descargar REYMAR Studio para Mac (REYMAR_Studio_Mac.zip)](https://github.com/reymarsphotography/reymar-studio/raw/main/descargas/REYMAR_Studio_Mac.zip)** · Intel y Apple Silicon
+
+1. Descomprime el zip y arrastra **REYMAR Studio** a Aplicaciones.
+2. La primera vez: clic derecho sobre la app › **Abrir**. Si macOS no lo permite: Ajustes del Sistema › Privacidad y seguridad › **Abrir igualmente** (la app aún no está firmada por Apple).
+3. REYMAR se abre y te guía: plugin de Photoshop, Ollama y los modelos de IA.
+
+Necesita macOS 14 Sonoma o posterior y Photoshop 2024 o posterior. Las actualizaciones llegan igual que en Windows, desde dentro de REYMAR. Versión de prueba: pendiente de validación con Photoshop en Mac.
+
 REYMAR está en **español e inglés**: cambia de idioma con el botón **EN / ES** de arriba.
 
 Las actualizaciones llegan solas: REYMAR avisa cuando hay una versión nueva y se actualiza con un clic.
 
 ## Qué necesitas
 
-- Windows 10 u 11
+- Windows 10 u 11, o macOS 14 Sonoma o posterior (Mac Intel o Apple Silicon)
 - Adobe Photoshop 2024 o posterior
 - Unos 12 GB libres: unos 8 GB para la IA local (Ollama, Qwen para editar y Gemma para el control de calidad) y el resto para trabajar con las fotos
 - Recomendado: tarjeta gráfica NVIDIA

@@ -7,5 +7,11 @@
   "tamano": 23333888,
   "instalador": "descargas/REYMAR_Instalar.zip",
   "sha256_instalador_zip": "2ca51def8bb373f680334420bd820770646f716cce8b490875e4df3bb0436afb",
-  "tamano_instalador_zip": 16583966
+  "tamano_instalador_zip": 16583966,
+  "programa_mac": "descargas/REYMAR_Studio_mac",
+  "sha256_mac": "7cbd4069c959be84246c411624c1c648fd438e1b513c6832092f8c531eb53000",
+  "tamano_mac": 44810240,
+  "instalador_mac": "descargas/REYMAR_Studio_Mac.zip",
+  "sha256_instalador_mac": "5b9e1caa1dea4f40c7b0d2526a6569628530682e36ed0c5cbdd8540d73c7ded6",
+  "tamano_instalador_mac": 31401333
 }
