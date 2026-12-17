@@ -1,0 +1,27 @@
+name: Publicar REYMAR Studio 1.36.28
+on:
+  push:
+    branches: ['distribucion/1.36.28-e301e88']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar archivos y publicar juntos sobre 1.36.27
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "1639c113440204eef1c36944dd43a3f64bef0c07"
+          git worktree add --detach ../publicado origin/main
+          cat paquete/programa.{0,1,2} > ../publicado/descargas/REYMAR_Studio.exe
+          cat paquete/instalador.{0,1} > ../publicado/descargas/REYMAR_Instalar.zip
+          cp paquete/latest.json ../publicado/latest.json
+          cd ../publicado
+          echo '91147a4fade6f1fc03f912f7529b9772f7a161bcc9882c8aeedc6fa96cd75f1d  descargas/REYMAR_Studio.exe' | sha256sum -c -
+          echo 'e1e5fc32a53e2b8f0f98032e27f39cf8907afef0964bc3382c33af203e90c1d3  descargas/REYMAR_Instalar.zip' | sha256sum -c -
+          unzip -t descargas/REYMAR_Instalar.zip
+          git add latest.json descargas/REYMAR_Studio.exe descargas/REYMAR_Instalar.zip
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'REYMAR Studio 1.36.28'
+          git push origin HEAD:refs/heads/main

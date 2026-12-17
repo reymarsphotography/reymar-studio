@@ -1,0 +1,11 @@
+{
+  "version": "1.36.28",
+  "notas": "REYMAR Studio 1.36.28. Esferas en los 24 estilos. Instrucciones internas para Ollama en inglés. Fine Art reconoce el nombre escrito, conserva negros profundos y se incluye en la evaluación visual. Elección de color por edición, revisión previa de modos selectivos, protección contra informes sin JPEG utilizable y omisión del revelado global en Solo el fondo. Pendiente validación en Photoshop real.",
+  "notes_en": "REYMAR Studio 1.36.28. Sphere previews, English local model instructions, Fine Art recognition and style-aware review, per-edit color scope, selective pre-save review, report validation and background-only grading safeguards. Real Photoshop validation pending.",
+  "programa": "descargas/REYMAR_Studio.exe",
+  "sha256": "91147a4fade6f1fc03f912f7529b9772f7a161bcc9882c8aeedc6fa96cd75f1d",
+  "tamano": 19660288,
+  "instalador": "descargas/REYMAR_Instalar.zip",
+  "sha256_instalador_zip": "e1e5fc32a53e2b8f0f98032e27f39cf8907afef0964bc3382c33af203e90c1d3",
+  "tamano_instalador_zip": 13286527
+}
