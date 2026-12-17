@@ -1,17 +1,17 @@
 {
-  "version": "2.0.0",
-  "notas": "REYMAR Studio 2.0. Diseño nuevo: barra lateral, visor grande con Mi foto, Referencia y Antes/Después (deslizador, zoom, lado a lado y pantalla completa), panel Referencia con Aprobar, Corregir y Rechazar, y carrusel tipo Cover Flow de tus fotos (selección múltiple) y de los 24 estilos con esferas. Edita una foto, solo las seleccionadas o la sesión completa con un mismo estilo. Sesión coherente, selección inteligente con estrellas para Lightroom, estilos de un clic y doble exposición. REYMAR abre Ollama solo si está cerrado. Versión para Mac. Modo claro, oscuro o automático. Se conservan todas las funciones anteriores, incluidos Retouch4me, presets, capas, PSD y RAW intactos. Pendiente validación completa en Photoshop real.",
-  "notes_en": "REYMAR Studio 2.0. New design: sidebar, large viewer with My photo, Reference and Before/After (slider, zoom, side by side and full screen), Reference panel with Approve, Correct and Reject, and a Cover Flow carousel of your photos (multiple selection) and the 24 styles. Edit one photo, only the selected ones or the whole session with one style. Coherent session, smart selection with stars for Lightroom, one-click styles and double exposure. REYMAR opens Ollama by itself when it is closed. Mac version. Light, dark or automatic mode. All previous functions kept, including Retouch4me, presets, layers, PSD and untouched RAW. Full real Photoshop validation pending.",
+  "version": "2.0.1",
+  "notas": "REYMAR Studio 2.0.1. Arreglo: si cargas una foto de referencia, manda la referencia; el estilo del carrusel ya no se mezcla con ella (REYMAR te avisa si quita un estilo). En el carrusel de estilos, el estilo se aplica solo si lo marcas (✓ dorado); el que se ve de frente ya no se aplica. Otra pulsación lo desmarca. Nuevo: controla REYMAR desde el móvil. En Ajustes › Control desde el móvil, actívalo y pulsa «Emparejar un móvil»; escanea el código QR con la cámara del iPhone. Desde el móvil eliges fotos de las carpetas que abriste en el PC, eliges estilo, pulsas Editar, ves el progreso y apruebas o rechazas el antes y después. Todo el trabajo lo sigue haciendo el PC. Funciona en el wifi de casa y, fuera de casa, con Tailscale. Viene apagado y solo funciona con móviles emparejados (pendiente de prueba en iPhone real). Modo claro, oscuro o automático. REYMAR Studio 2.0. Diseño nuevo: barra lateral, visor grande con Mi foto, Referencia y Antes/Después (deslizador, zoom, lado a lado y pantalla completa), panel Referencia con Aprobar, Corregir y Rechazar, y carrusel tipo Cover Flow de tus fotos (selección múltiple) y de los 24 estilos con esferas. Edita una foto, solo las seleccionadas o la sesión completa con un mismo estilo. Sesión coherente, selección inteligente con estrellas para Lightroom, estilos de un clic y doble exposición. REYMAR abre Ollama solo si está cerrado. Versión para Mac. Se conservan todas las funciones anteriores, incluidos Retouch4me, presets, capas, PSD y RAW intactos. Pendiente validación completa en Photoshop real.",
+  "notes_en": "REYMAR Studio 2.0.1. Fix: when you load a reference photo, the reference leads; the carousel style no longer mixes with it (REYMAR tells you if it removes a style). In the styles carousel, a style applies only if you mark it (gold ✓); the one in front is no longer applied. Another click unmarks it. New: control REYMAR from your phone. In Settings › Phone remote control, turn it on and press «Pair a phone»; scan the QR code with the iPhone camera. From the phone you pick photos from folders opened on the PC, choose a style, press Edit, follow the progress and approve or reject the before/after. The PC still does all the work. Works on home Wi-Fi and, away from home, with Tailscale. Off by default and only paired phones can use it (real iPhone testing pending). Light, dark or automatic mode. REYMAR Studio 2.0. New design: sidebar, large viewer with My photo, Reference and Before/After (slider, zoom, side by side and full screen), Reference panel with Approve, Correct and Reject, and a Cover Flow carousel of your photos (multiple selection) and the 24 styles. Edit one photo, only the selected ones or the whole session with one style. Coherent session, smart selection with stars for Lightroom, one-click styles and double exposure. REYMAR opens Ollama by itself when it is closed. Mac version. All previous functions kept, including Retouch4me, presets, layers, PSD and untouched RAW. Full real Photoshop validation pending.",
   "programa": "descargas/REYMAR_Studio.exe",
-  "sha256": "ac1907ceb2acea869ca2b11f2a1688be722889bb1c1adc5c53379cf8eb8a9982",
-  "tamano": 23395840,
+  "sha256": "d7d26fa2e85e553457bbf9e5023384b016e594bfd13d1e8d13ce0df9e23f9c33",
+  "tamano": 23541248,
   "instalador": "descargas/REYMAR_Instalar.zip",
-  "sha256_instalador_zip": "c260734c4cd9be93670a7f725e014dc9bfb72ea949f31b0469bdb29bc43698bf",
-  "tamano_instalador_zip": 16607375,
+  "sha256_instalador_zip": "4dc7cd385dcf3c5e0b069d2de44d0df40e63ebc631cd712939e7a39413ce4d83",
+  "tamano_instalador_zip": 16666113,
   "programa_mac": "descargas/REYMAR_Studio_mac",
-  "sha256_mac": "3c146f38db162710833a398ecc6464cb477018f737813b642e57dd1a59556b6f",
-  "tamano_mac": 44810240,
+  "sha256_mac": "d1b1bcfc53fa03015e411708e3ee948493d14d76404ebd618dff17427dee4923",
+  "tamano_mac": 45105152,
   "instalador_mac": "descargas/REYMAR_Studio_Mac.zip",
-  "sha256_instalador_mac": "61a9fd7d238b3d1b0cd8496f56a7aedfeb06c87de10677075d07ab9b101a8450",
-  "tamano_instalador_mac": 31406687
+  "sha256_instalador_mac": "340b4249f414760ae2ec5559fc0bdaf0831c7aa704360239da267a47ac7ae3ae",
+  "tamano_instalador_mac": 31523866
 }
